@@ -1,9 +1,9 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
 		<RootNamespace>VionheartScarlet</RootNamespace>
-		<Version>1.4.6</Version>
+		<Version>1.5</Version>
 		<IsNickelMod>True</IsNickelMod>
-		<IncludedModProjectPaths>i18n;assets</IncludedModProjectPaths>
+		<ModFiles>i18n;assets</ModFiles>
 		<LangVersion>12.0</LangVersion>
 		<TargetFramework>net8.0</TargetFramework>
 		<ImplicitUsings>disable</ImplicitUsings>
